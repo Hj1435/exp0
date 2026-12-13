@@ -1,0 +1,12 @@
+name: upkie
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - upkie=13.2.0
+  - pybullet=3.25
+  - matplotlib
+  # 避免 conda 选中在本机崩溃的 MKL 后端；改用 OpenBLAS
+  - "libblas=*=*openblas"
+  - "libcblas=*=*openblas"
+  - "liblapack=*=*openblas"

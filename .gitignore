@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.matplotlib/
+
+# 以下为本地额外材料，不提交到 Git 仓库
+results/
+参数修改说明.md
+exp0_video.py
+.DS_Store
+Thumbs.db
